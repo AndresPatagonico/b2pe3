@@ -10,5 +10,4 @@ const userSchema = new mongoose.Schema({
   role: { type: String, default: 'user', enum: ['user', 'admin'] }
 });
 
-// Asegúrate de que use esta exportación nombrada exacta:
 export const userModel = mongoose.model(userCollection, userSchema);

@@ -11,5 +11,4 @@ app.use(cookieParser());
 
 app.use('/api/sessions', sessionsRouter);
 
-// Asegúrate de tener esta línea al final de src/app.js:
 export default app;

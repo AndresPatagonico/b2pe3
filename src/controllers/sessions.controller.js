@@ -75,7 +75,6 @@ export const loginUser = async (req, res) => {
 };
 
 export const getCurrentUser = (req, res) => {
-  // req.user ya viene poblado y validado gracias al middleware authToken
   res.status(200).json({ status: 'success', payload: req.user });
 };
 
